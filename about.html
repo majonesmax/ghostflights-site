@@ -41,7 +41,7 @@
 
 <h2>How to watch</h2>
 <ul>
-  <li>Turn the channel knob on the set. Channels 1 to 17 are one airline each on its own route map. Channel 0 is the guide with what's on and channel 18 is Skyarium Presents.</li>
+  <li>Turn the channel knob on the set. Channels 1 to <span data-ch="last">20</span> are one airline each on its own route map. Channel 0 is the guide with what's on and channel <span data-ch="presents">21</span> is Skyarium Presents.</li>
   <li>Turn the volume knob for the music.</li>
   <li>Click a plane to follow it. Click its caption to see which timetable it came from.</li>
   <li>Want it bigger? Use "Bigger picture" under the set.</li>
@@ -73,7 +73,8 @@
 <h2>Where it comes from</h2>
 <p>Ghostflights is a station in <a href="https://skyarium.app">Skyarium</a>'s world.</p>
 <p>Skyarium is a planetarium for plane spotting on your iPhone. Instead of a map from above it shows the sky from where you stand. Real flights cross a drawn horizon at their real height and place in the paint they fly today. Tap one and it turns in 3D. It's free with no ads or accounts.</p>
-<p>At night the flights on this station fly again in Skyarium. In the next update every one of them from 9 p.m. to 7 a.m. crosses your own sky at its real hour. They glow pale blue and are marked Ghost.</p>
+<p>In your own sky. In Skyarium the flights on this station fly again at night, over the real map and over you. Every airline here, every night from 9 p.m. They glow pale blue and say Ghost, so you'll never mistake one for a real plane.</p>
+<p><a href="https://apps.apple.com/us/app/skyarium/id6826740904">Get Skyarium on the App Store</a></p>
 <p>The planes are painted with <a href="https://majonesmax.github.io/open-liveries/">Open Liveries</a>, an open set of airline paint schemes. It started as Skyarium's own library of liveries and was opened up for anyone to use.</p>
 <p>On a phone, the <a href="timetable.html">timetables</a> show each airline's flights in the air and its next departures. The flights are also <a href="api.html">data you can use</a> in your own projects.</p>
 <h2>Credits</h2>
@@ -91,6 +92,13 @@
 <h2>Privacy</h2>
 <p>We count visits with Cloudflare Web Analytics. It uses no cookies and keeps nothing about you.</p>
 </main>
+<script src="channels.js"></script>
+<script>
+  // The channel numbers from the set's own list, so a new airline doesn't need this page edited: Skyarium Presents is
+  // always the channel after the last airline.
+  { const last = Math.max(...Object.keys(window.BOARD_CHANNELS || {}).map(Number));
+    if (isFinite(last)) for (const e of document.querySelectorAll('[data-ch]')) e.textContent = e.dataset.ch === 'last' ? last : last + 1; }
+</script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "4cba6f94f2eb473ca28dcd89820d1fc4"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

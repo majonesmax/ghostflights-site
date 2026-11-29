@@ -95,6 +95,20 @@ window.SPONSORS = (() => {
       S('Sawtooth Ski Rental', 'ski', ['Skis, boots and poles by the day.', 'Wax while you wait.'], 'Ketchum, Idaho', '555-0161', '#2a3c5a', '#cfe8ff'),
       skyarium('Phoenix'),
     ],
+    FL1950: [
+      S('Stapleton Lanes', 'bowling', ['40 lanes and a coffee shop.', 'Mile-high leagues on Tuesdays.'], 'Denver, by the airport', '555-0169', '#16324a', '#ffd23c'),
+      S('Front Range Ski Rental', 'ski', ['Skis, boots and poles by the day.', 'Open before the first flight up.'], 'Colfax Avenue, Denver', '555-0170', '#2a3c5a', '#cfe8ff'),
+      S('Larimer Street Chile House', 'food', ['Green chile by the bowl or the quart.', 'Breakfast burritos from six.'], 'Denver', '555-0180', '#3a1a0e', '#ffcf6a'),
+      S('Aurora TV & Radio', 'tv', ['Color sets fixed while you wait.', 'House calls in Aurora and Denver.'], 'Aurora, Colorado', '555-0181', '#3b2a1c', '#ffcf8a'),
+      skyarium('Denver'),
+    ],
+    AQ1946: [
+      S('Kapiolani Surf Shop', 'surf', ['Boards to rent by the hour.', 'Lessons at Waikiki every morning.'], 'Honolulu', '555-0182', '#0e3448', '#ffd06a'),
+      S('Nimitz Plate Lunch', 'food', ['Two scoops rice and macaroni salad.', 'Open early for the first flight to Maui.'], 'Honolulu, by the airport', '555-0186', '#3a1a0e', '#ffcf6a'),
+      S('Island Video', 'video', ['VHS and Beta.', 'New movies on the Tuesday flight from the mainland.'], 'Kaimuki, Honolulu', '555-0191', '#122a4a', '#8ad4ff'),
+      S('Kahului Lanes', 'bowling', ['24 lanes and a saimin counter.', 'Leagues forming now.'], 'Kahului, Maui', '555-0196', '#16324a', '#ffd23c'),
+      skyarium('Honolulu'),
+    ],
     PE1981: [
       S('Ironbound Grill', 'food', ['Portuguese steak on a hot stone.', 'Paella for two on Sundays.'], 'Ironbound, Newark', '555-0118', '#3a1a0e', '#ffcf6a'),
       S('Exit 13A Motor Lodge', 'motel', ['Shuttle to every terminal.', 'Color TV and free ice.'], 'Elizabeth, off the Turnpike', '555-0144', '#4a1a14', '#ffb070'),
@@ -118,6 +132,13 @@ window.SPONSORS = (() => {
       S('Airport Parkway Motor Inn', 'motel', ['Color TV and free coffee.', 'Ten minutes from Greater Pitt.'], 'Coraopolis, Pennsylvania', '555-0149', '#4a1a14', '#ffb070'),
       S('Station Square Arcade', 'arcade', ['Forty games and skee-ball.', 'Tokens four for a dollar.'], 'Pittsburgh', '555-0150', '#1a1030', '#ff7ae0'),
       skyarium('Pittsburgh'),
+    ],
+    HP1981: [
+      S('Camelback Lanes', 'bowling', ['32 lanes and it\'s cool inside.', 'Leagues forming for the spring.'], 'Scottsdale, Arizona', '555-0151', '#16324a', '#ffd23c'),
+      S('Sky Harbor Motor Hotel', 'motel', ['Pool, color TV and an airport van.', 'Ask about the crew rate.'], 'Phoenix, off 24th Street', '555-0155', '#4a1a14', '#ffb070'),
+      S('Saguaro Taco Stand', 'food', ['Green corn tamales in season.', 'Open early for the first bank out.'], 'Tempe, Arizona', '555-0160', '#3a1a0e', '#ffcf6a'),
+      S('Mesa Video Club', 'video', ['VHS and Beta.', 'Two movies and a VCR for the weekend.'], 'Mesa, Arizona', '555-0165', '#122a4a', '#8ad4ff'),
+      skyarium('Phoenix'),
     ],
     ML1979: [
       S('Cicero Avenue Lanes', 'bowling', ['36 lanes and a pro shop.', 'Midnight bowling on Fridays.'], 'Chicago, across from Midway', '555-0107', '#16324a', '#ffd23c'),

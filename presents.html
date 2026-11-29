@@ -51,6 +51,7 @@
   <div class="light"></div>
   <div class="scan"></div>
 </div></div>
+<script src="channels.js"></script>
 <script src="slides.js"></script>
 <script src="sponsors.js"></script>
 <script src="channel.js"></script>
@@ -61,7 +62,8 @@
   // the set (index.html) as the last channel.
   const { toSet, now } = Channel;
   const { block, text, wrap, finish, WHITE, AMBER, BAND, DEEP } = Channel.cg;
-  const CH = Channel.params.get('ch') || '18';
+  // Skyarium Presents is the channel after the last airline (the set's own list, so a new airline needs no edit here).
+  const CH = Channel.params.get('ch') || String(Math.max(0, ...Object.keys(window.BOARD_CHANNELS || {}).map(Number)) + 1);
   const SLIDE_MS = 16000, CARD_MS = 9000, PER_CARDS = 3; // three slides, then a word from a sponsor
   const CYCLE = PER_CARDS * SLIDE_MS + CARD_MS;
   const SLIDES = window.SLIDES;

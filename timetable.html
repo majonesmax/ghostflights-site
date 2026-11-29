@@ -74,6 +74,17 @@
   .trip .end { position: absolute; top: 3px; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: var(--white); }
   .trip .now { position: absolute; top: 1px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--amber);
     box-shadow: 0 0 8px 2px rgba(255, 191, 46, 0.55); }
+  /* It pulses as Skyarium pulses a ghost flight (PlaneTuning.Ghost): once every 2.4 s a smooth rise and fall, the glow
+     swelling to 2.3 times as wide and from 0.3 to 1.7 of its strength, the light 1.4 times as wide. Still for anyone who
+     asks for less motion. */
+  .trip .now::before { content: ""; position: absolute; inset: -6px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 191, 46, 0.75), rgba(255, 191, 46, 0.3) 45%, rgba(255, 191, 46, 0) 70%); }
+  @media (prefers-reduced-motion: no-preference) {
+    .trip .now { box-shadow: none; animation: ghost-core 1.2s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate; }
+    .trip .now::before { animation: ghost-glow 1.2s cubic-bezier(0.37, 0, 0.63, 1) infinite alternate; }
+  }
+  @keyframes ghost-core { from { transform: scale(1); } to { transform: scale(1.4); } }
+  @keyframes ghost-glow { from { transform: scale(1); opacity: 0.18; } to { transform: scale(1.64); opacity: 1; } }
   footer { color: var(--quiet); font-size: 12px; padding: 26px 16px 40px; line-height: 1.5; letter-spacing: 0.01em; }
   footer a { color: var(--amber); }
 </style>
@@ -180,8 +191,8 @@
   // the nearest city, when that's close). Its place is the one the broadcast draws: along the great circle between its
   // airports, by its timetable times. Land or water from a small map loaded with the first card (landmask.js).
   // In Skyarium (from 1.11) every flight leaving from 9 p.m. or landing by 7 a.m. flies again at night as a ghost; over
-  // land near a city, the card says so. Off until 1.11 is out.
-  const SKYARIUM_GHOSTS = false;
+  // land near a city, the card says so. On from 2026-11-28 (the owner).
+  const SKYARIUM_GHOSTS = true;
   let mask = null;
   const loadMask = () => (mask ||= new Promise((ok, fail) => document.head.appendChild(Object.assign(document.createElement('script'),
     { src: 'landmask.js', onload: () => { // the runs unpacked into one byte a cell: 0 water, else a country's number
